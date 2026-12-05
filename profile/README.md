@@ -40,6 +40,8 @@ Built on the right values:
 
 | Project | What it does |
 |---|---|
+| [**Ritween**](https://github.com/nexifle/ritween) — Video Framework | A code-first video framework for creating MP4 videos from TypeScript or JavaScript scenes, with WebGPU rendering, browser-based preview, and CLI workflows. |
+| [**NXNotch**](https://notch.nexifle.com/) — Windows App | A dynamic notch for Windows that brings daily utilities to the top of your screen, including agenda, prayer times, media controls, and the Riksa AI voice assistant. |
 | [**BraceKit**](https://bracekit.nexifle.com) — Chrome Extension · 2026 | Embeds a full AI workspace in your browser sidebar: multi-provider LLM support (OpenAI, Claude, Gemini, xAI, DeepSeek, Ollama), page-context reading, AI floating toolbar, and MCP integration. Everything local — no account, no telemetry. |
 | [**Nexi Plan**](https://github.com/nexifle/nexi-plan) — CLI · 2026 | A CLI task tracker (`np`) with hierarchical tasks and *convergence* tracking (1.0 → 0.01) that prevents AI agents from false-positive "done" claims. SQLite-backed, fully local, deep Claude Code integration. |
 
